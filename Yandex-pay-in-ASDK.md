@@ -62,7 +62,12 @@ fun TinkoffAcquiring.addYandexResultListener(
 )
 ```
 
+После выбора карты, библиотека запустит процесс оплаты самостоятельно. Процесс не остановится при сворачивания экрана. 
+В процессе оплаты будет показана шторка со статусом оплаты(в процессе\успех\ошибка), кастомизировать этот экран нельзя.
 
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/37448471/209481065-50e8d27d-8e60-4bd7-90c1-3c6b3a84dcdd.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/37448471/209481310-76620b41-58f5-4f75-b9f2-d1681e151257.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/37448471/209481363-726be8d2-da65-483c-9d48-4f698c522519.png">
 
 
 
