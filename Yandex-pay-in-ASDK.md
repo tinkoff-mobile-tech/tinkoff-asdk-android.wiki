@@ -39,7 +39,7 @@ fun TinkoffAcquiring.createYandexPayButtonFragment(
 ): YandexButtonFragment 
 ```
 Данный метод рекомедуется для создания кнопки, вариант использования можно посмотреть в sample, `PayableActivity#createYandexButtonFragment`
-Параметр `options` можно сетить в рантайме. Обратите внимания, что повторная оплата для одного и того же `OrderId` вернет ошибку.
+Параметр `options` можно сетить в рантайме. Обратите внимание, что повторная оплата для одного и того же `OrderId` вернет ошибку.
 
 Предусмотрены ситуации, когда `YandexButtonFragment` может быть восстановлен из `bundle`, после этого необходимо вызвать метод `TinkoffAcquiring.addYandexResultListener` на фрагменте, для корректной работы. 
 Рассмотрим метод привязки листнера.
