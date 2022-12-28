@@ -16,16 +16,17 @@ Yandex pay button имеет несколько параметров для ка
 /**
  * Создает обертку для элемента yandex-pay-button для выбора средства оплаты
  *
- * @param activity              контекст для дальнейшей навигации платежного флоу из Activity
- * @param yandexPayData         параметры, для настройки yandex-pay библиотеки, полученные от бэка
- * @param options               настройки платежной сессии
- * @param yandexPayRequestCode  код для получения результата, по завершению работы экрана Acquiring SDK
- * @param isProd                выбор окружения для яндекса YandexPayEnvironment.Prod или YandexPayEnvironment.Sandbox
- * @param enableLogging         включение логгирования событий YandexPay // логгирования происходит в яндексе
- * @param themeId               идентификатор темы приложения, параметры которого будет использованы для
- *                              отображение yandex-pay-button
- * @param onYandexErrorCallback дополнительный метод для возможности обработки ошибки от яндекса на
- *                              стороне клиентского приложения
+ * @param activity               контекст для дальнешей навигации платежного флоу из Activity
+ * @param yandexPayData          параметры, для настройки yandex-pay библиотеки, полученные от бэка
+ * @param options                настройки платежной сессии
+ * @param yandexPayRequestCode   код для получения результата, по завершению работы экрана Acquiring SDK
+ * @param isProd                 выбор окружения для яндекса YandexPayEnvironment.Prod или YandexPayEnvironment.Sandbox
+ * @param enableLogging          включение логгирования событий YandexPay
+ * @param themeId                идентификатор темы приложения, параметры которого будет использованы для
+ *                               отображение yandex-pay-button
+ * @param onYandexErrorCallback  дополнительный метод для возможности обработки ошибки от яндекса на
+ *                               стороне клиентского приложения
+ * @param onYandexCancelCallback дополнительный метод для возможности обработки отмены
  */
 fun TinkoffAcquiring.createYandexPayButtonFragment(
     activity: FragmentActivity,
@@ -48,11 +49,12 @@ fun TinkoffAcquiring.createYandexPayButtonFragment(
 /**
  * Создает слушатель, который обрабатывает результат флоу yandex-pay
  *
- * @param activity              контекст для дальнешей навигации платежного флоу из Activity
- * @param fragment              экземляр фрагмента - обертки над яндексом
- * @param yandexPayRequestCode  код для получения результата, по завершению работы экрана Acquiring SDK
- * @param onYandexErrorCallback дополнительный метод для возможности обработки ошибки от яндекса на
- *                              стороне клиентского приложения
+ * @param activity                контекст для дальнешей навигации платежного флоу из Activity
+ * @param fragment                экземляр фрагмента - обертки над яндексом
+ * @param yandexPayRequestCode    код для получения результата, по завершению работы экрана Acquiring SDK
+ * @param onYandexErrorCallback   дополнительный метод для возможности обработки ошибки от яндекса на
+ *                                стороне клиентского приложения
+ * @param onYandexCancelCallback  дополнительный метод для возможности обработки отмены
  */
 fun TinkoffAcquiring.addYandexResultListener(
     fragment: YandexButtonFragment,
