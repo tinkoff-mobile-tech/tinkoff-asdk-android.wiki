@@ -73,6 +73,14 @@ fun TinkoffAcquiring.addYandexResultListener(
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/37448471/209481310-76620b41-58f5-4f75-b9f2-d1681e151257.png">
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/37448471/209481363-726be8d2-da65-483c-9d48-4f698c522519.png">
 
+# 4. Combi-init YandexPay.
 
+Так же вы можете использовать YandexPay в варианте, где запрос init реализован на вашем бекенде, для этого вам необходимо переопределить аргумент `onYandexSuccessCallback` в методе `TinkoffAcquiring#createYandexPayButtonFragment`, для внедрения своей логики. Затем открыть экран яндекс-флоу я помощью метода `TinkoffAcquiring#openYandexPaymentScreen` и передать туда необходимые параметры.
+
+Пример работы combi-init можно посмотреть в классе `DetailsActivity`
+
+
+<img width="625" alt="image" src="https://user-images.githubusercontent.com/37448471/218110938-1acefc75-9fb2-43a5-802f-c7da6304ceb3.png">
+ 
 
  
