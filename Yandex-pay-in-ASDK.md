@@ -79,6 +79,10 @@ fun TinkoffAcquiring.addYandexResultListener(
 
 Пример работы combi-init можно посмотреть в классе `DetailsActivity`
 
+ 
+При интеграции YandexPay с Combi-init, обратите внимание параметрам в запросе init, вы должны сформировать поле DATA и добавить туда данные самостоятельно. Пример формирования можно посмотреть в исходниках  - `InitRequest#putDataIfNonNull`
+
+  
 
 <img width="625" alt="image" src="https://user-images.githubusercontent.com/37448471/218110938-1acefc75-9fb2-43a5-802f-c7da6304ceb3.png">
  
